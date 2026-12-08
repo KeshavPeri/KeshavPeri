@@ -31,7 +31,7 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 
 | # | Repo | Video? | How to capture |
 |---|---|---|---|
-| 1 | fpl-advisor | Yes, 20-30 s | Live site only (needs its Supabase data). Screenshots from a browser that can reach the live URL, then a screenshot-tour video. |
+| 1 | fpl-advisor | Yes, 20-30 s | Built locally against sample data (`tools/demo-kit/fpl_mock.py` stands in for Supabase). Never film the live site: it shows real people's names. |
 | 2 | biz (Inflo) | Yes, 20-30 s | Local: open `docs/mockups/inflo-one.html` and the other mockups in a headless browser and record. |
 | 3 | crickllion | Yes, 20-30 s | Local: `npm run build && npm start`, record a played over. |
 | 4 | tickle | Yes, 20-30 s | Local: `python3 -m http.server 8080` from the repo root, record a game. |
@@ -75,21 +75,21 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 ### Phase 1: READMEs (text first, media slots marked)
 - [x] 1.1 tickle README (none exists today)
 - [x] 1.2 crickllion README rewrite (keep run instructions under "For developers")
-- [ ] 1.3 biz (Inflo) README (none exists today)
-- [ ] 1.4 fpl-advisor README rewrite (keep pipeline notes under "For developers"), on its branch
+- [x] 1.3 biz (Inflo) README (none exists today)
+- [x] 1.4 fpl-advisor README rewrite (keep pipeline notes under "For developers"), on its branch
 - [ ] 1.5 the-jerry-predictions README rewrite, on its branch
 - [ ] 1.6 app-factory README (none exists today) explaining the Claude pipeline, linking codex-app-factory as the Codex version
 - [ ] 1.7 codex-app-factory README: add a short top section linking back to app-factory
 
 ### Phase 2: screenshots
-- [ ] 2.1 tickle, crickllion, Inflo: capture locally
+- [x] 2.1 tickle, crickllion, Inflo: capture locally
 - [ ] 2.2 FPL Advisor, Jerry Predictions: capture from the live sites
 
 ### Phase 3: videos (the four main ones)
 - [x] 3.1 Crickllion video + GIF
 - [x] 3.2 Tickle video + GIF
-- [ ] 3.3 Inflo video + GIF
-- [ ] 3.4 FPL Advisor video + GIF
+- [x] 3.3 Inflo video + GIF
+- [x] 3.4 FPL Advisor video + GIF
 - [ ] 3.5 App Factory pipeline diagram
 
 ### Phase 4: profile page
@@ -113,3 +113,4 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - 2026-12-08 Claude: surveyed repos, wrote plan.
 - 2026-12-08 Claude: profile repo created by Keshav; plan and Codex handoff pushed. Tickle demo video recorded (not yet committed).
 - 2026-12-08 Claude: Tickle and Crickllion READMEs + demo videos pushed to main.
+- 2026-12-08 Claude: Inflo README + video pushed to biz main. FPL Advisor README + sample-data video pushed to branch claude/portfolio-readme (needs merge, task 5.3).

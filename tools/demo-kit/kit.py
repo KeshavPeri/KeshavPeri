@@ -120,7 +120,7 @@ async def smooth_scroll(frame, y, wait=1.0, dur=0.8):
     await frame.evaluate("""([y, ms]) => { const s = scrollY, max = document.documentElement.scrollHeight - innerHeight;
       const to = Math.max(0, Math.min(y, max)), t0 = performance.now();
       const ease = (t) => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-      const step = (now) => { const t = Math.min(1, (now - t0) / ms); scrollTo(0, s + (to - s) * ease(t)); if (t < 1) requestAnimationFrame(step); };
+      const step = () => { const t = Math.min(1, (performance.now() - t0) / ms); scrollTo(0, s + (to - s) * ease(t)); if (t < 1) requestAnimationFrame(step); };
       requestAnimationFrame(step); }""", [y, ms])
     await asyncio.sleep(max(wait, dur) * SLOW)
 
@@ -128,3 +128,14 @@ async def smooth_scroll(frame, y, wait=1.0, dur=0.8):
 async def type_slow(locator, text, delay=110):
     await locator.click()
     await locator.press_sequentially(text, delay=delay * SLOW)
+
+
+async def scroll_el(frame, selector, y, dur=0.9, wait=None):
+    """Smoothly scroll a scrollable element inside the app. y='end' scrolls to the bottom."""
+    ms = dur * 1000 * SLOW
+    await frame.evaluate("""([sel, y, ms]) => { const el = document.querySelector(sel); if (!el) return;
+      const s = el.scrollTop, max = el.scrollHeight - el.clientHeight, to = y === 'end' ? max : Math.max(0, Math.min(y, max)), t0 = performance.now();
+      const ease = (t) => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      const step = () => { const t = Math.min(1, (performance.now() - t0) / ms); el.scrollTop = s + (to - s) * ease(t); if (t < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); }""", [selector, y, ms])
+    await asyncio.sleep((wait if wait is not None else dur) * SLOW)
