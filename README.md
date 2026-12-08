@@ -1,8 +1,8 @@
 # Hi, I'm Keshav
 
-I'm an AI consultant in Singapore. At work I help organisations start using AI agents. In my own time I design the agent pipelines that build my apps, and I use those apps every day.
+I love building things. Here are a few apps I've designed and built with AI agents. If you'd like to build something together, I'm always happy to collaborate.
 
-I trained as a mechanical engineer, not a software developer. I decide what to build, write the spec, and direct AI agents (Claude Code and Codex) that write, test and ship the code. Everything below was built that way. [Watch the one-minute reel](https://github.com/KeshavPeri/KeshavPeri/raw/main/media/portfolio-reel.mp4).
+https://github.com/user-attachments/assets/ec9b3869-f6e5-4126-9bfd-63ad6ba7d565
 
 ## Builds
 
@@ -11,15 +11,15 @@ I trained as a mechanical engineer, not a software developer. I decide what to b
 <td width="50%" valign="top">
 
 ### [FPL Advisor](https://github.com/KeshavPeri/fpl-advisor)
-[![FPL Advisor](https://github.com/KeshavPeri/fpl-advisor/raw/main/docs/media/fpl-advisor-demo.gif)](https://github.com/KeshavPeri/fpl-advisor)
-A Fantasy Premier League advisor that arrives with the decision made: transfer, captain and chips, sent to my phone before every deadline. Built overnight by my AI agent pipeline. I use it every day.
+[![FPL Advisor](media/fpl-advisor-demo.gif)](https://github.com/KeshavPeri/fpl-advisor)
+A Fantasy Premier League advisor that arrives with the decision made: transfer, captain and chips, sent to my phone before every deadline. Built overnight by my AI agent pipeline.
 
 </td>
 <td width="50%" valign="top">
 
-### [Inflo](https://github.com/KeshavPeri/biz)
-[![Inflo](https://github.com/KeshavPeri/biz/raw/main/docs/media/inflo-demo.gif)](https://github.com/KeshavPeri/biz)
-A deal operating system for India's creator economy, from first pitch to final payment, with AI that turns a negotiation into terms. Prototype, with a co-founder who leads design.
+### [Inflo](https://github.com/KeshavPeri/inflo)
+[![Inflo](https://github.com/KeshavPeri/inflo/raw/main/docs/media/inflo-demo.gif)](https://github.com/KeshavPeri/inflo)
+A deal operating system for India's creator economy, from first pitch to final payment, with AI that turns a negotiation into agreed terms. Prototype.
 
 </td>
 </tr>
@@ -47,4 +47,4 @@ A daily Wordle-style game: guess the mystery stock from its chart and clues. Dat
 
 [![How my apps get built overnight](https://github.com/KeshavPeri/app-factory/raw/main/docs/media/app-factory-pipeline.png)](https://github.com/KeshavPeri/app-factory)
 
-[App Factory](https://github.com/KeshavPeri/app-factory) is my pipeline on Claude Code: I write the brief and tickets in the evening, agents build and test overnight, and I review and merge from my phone in the morning. Agents never merge, and anything touching money, personal data, accounts or live data waits for me. [Codex App Factory](https://github.com/KeshavPeri/codex-app-factory) is the same idea rebuilt for Codex.
+[App Factory](https://github.com/KeshavPeri/app-factory) is my pipeline on Claude Code: I write the brief and tickets in the evening, agents build and test overnight, and I review and merge in the morning. Agents never merge, and anything touching money, personal data, accounts or live data waits for me. [Codex App Factory](https://github.com/KeshavPeri/codex-app-factory) is the same idea rebuilt for Codex.
