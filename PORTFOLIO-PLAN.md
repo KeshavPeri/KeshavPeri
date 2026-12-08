@@ -93,7 +93,7 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - [x] 3.5 App Factory pipeline diagram
 
 ### Phase 4: profile page
-- [ ] 4.1 Profile README in `KeshavPeri/KeshavPeri`: two-line intro, project grid with GIFs, links, "how I build" section
+- [x] 4.1 Profile README in `KeshavPeri/KeshavPeri`: two-line intro, project grid with GIFs, links, "how I build" section
 - [ ] 4.2 Optional: 60-90 s portfolio reel stitched from the four videos, linked from the profile
 
 ### Phase 5: GitHub settings (needs Keshav signed in to GitHub)
@@ -115,3 +115,4 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - 2026-12-08 Claude: Tickle and Crickllion READMEs + demo videos pushed to main.
 - 2026-12-08 Claude: Inflo README + video pushed to biz main. FPL Advisor README + sample-data video pushed to branch claude/portfolio-readme (needs merge, task 5.3).
 - 2026-12-08 Claude: App Factory README + diagram and Codex App Factory summary pushed to main. Jerry README + sample-data screenshots pushed to branch codex/portfolio-readme (needs merge, task 5.3). Next: Phase 4 profile README, then Phase 5 settings.
+- 2026-12-08 Claude: profile README pushed. Opened PRs to merge: fpl-advisor #288, the-jerry-predictions #18 (the FPL GIF on the profile shows once #288 is merged).
