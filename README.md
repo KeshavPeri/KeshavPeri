@@ -2,7 +2,7 @@
 
 I'm an AI consultant in Singapore. At work I help organisations start using AI agents. In my own time I design the agent pipelines that build my apps, and I use those apps every day.
 
-I trained as a mechanical engineer, not a software developer. I decide what to build, write the spec, and direct AI agents (Claude Code and Codex) that write, test and ship the code. Everything below was built that way.
+I trained as a mechanical engineer, not a software developer. I decide what to build, write the spec, and direct AI agents (Claude Code and Codex) that write, test and ship the code. Everything below was built that way. [Watch the one-minute reel](media/portfolio-reel.mp4).
 
 ## Builds
 

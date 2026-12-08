@@ -94,7 +94,7 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 
 ### Phase 4: profile page
 - [x] 4.1 Profile README in `KeshavPeri/KeshavPeri`: two-line intro, project grid with GIFs, links, "how I build" section
-- [ ] 4.2 Optional: 60-90 s portfolio reel stitched from the four videos, linked from the profile
+- [x] 4.2 Optional: 60-90 s portfolio reel stitched from the four videos, linked from the profile
 
 ### Phase 5: GitHub settings (needs Keshav signed in to GitHub)
 - [x] 5.1 About box for each featured repo: description, website, topics
@@ -117,3 +117,4 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - 2026-12-08 Claude: App Factory README + diagram and Codex App Factory summary pushed to main. Jerry README + sample-data screenshots pushed to branch codex/portfolio-readme (needs merge, task 5.3). Next: Phase 4 profile README, then Phase 5 settings.
 - 2026-12-08 Claude: profile README pushed. Opened PRs to merge: fpl-advisor #288, the-jerry-predictions #18 (the FPL GIF on the profile shows once #288 is merged).
 - 2026-12-08 Claude: About boxes (description, website, topics) set on 8 repos; pinned fpl-advisor, biz, crickllion, tickle, the-jerry-predictions, app-factory.
+- 2026-12-08 Claude: 64-second portfolio reel at media/portfolio-reel.mp4, linked from the profile README. Remaining: 5.3 (Keshav merges fpl-advisor #288 and the-jerry-predictions #18) and 5.4 (biz public or private).
