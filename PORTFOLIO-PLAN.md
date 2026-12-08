@@ -77,20 +77,20 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - [x] 1.2 crickllion README rewrite (keep run instructions under "For developers")
 - [x] 1.3 biz (Inflo) README (none exists today)
 - [x] 1.4 fpl-advisor README rewrite (keep pipeline notes under "For developers"), on its branch
-- [ ] 1.5 the-jerry-predictions README rewrite, on its branch
-- [ ] 1.6 app-factory README (none exists today) explaining the Claude pipeline, linking codex-app-factory as the Codex version
-- [ ] 1.7 codex-app-factory README: add a short top section linking back to app-factory
+- [x] 1.5 the-jerry-predictions README rewrite, on its branch
+- [x] 1.6 app-factory README (none exists today) explaining the Claude pipeline, linking codex-app-factory as the Codex version
+- [x] 1.7 codex-app-factory README: add a short top section linking back to app-factory
 
 ### Phase 2: screenshots
 - [x] 2.1 tickle, crickllion, Inflo: capture locally
-- [ ] 2.2 FPL Advisor, Jerry Predictions: capture from the live sites
+- [x] 2.2 FPL Advisor, Jerry Predictions: capture from the live sites
 
 ### Phase 3: videos (the four main ones)
 - [x] 3.1 Crickllion video + GIF
 - [x] 3.2 Tickle video + GIF
 - [x] 3.3 Inflo video + GIF
 - [x] 3.4 FPL Advisor video + GIF
-- [ ] 3.5 App Factory pipeline diagram
+- [x] 3.5 App Factory pipeline diagram
 
 ### Phase 4: profile page
 - [ ] 4.1 Profile README in `KeshavPeri/KeshavPeri`: two-line intro, project grid with GIFs, links, "how I build" section
@@ -114,3 +114,4 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - 2026-12-08 Claude: profile repo created by Keshav; plan and Codex handoff pushed. Tickle demo video recorded (not yet committed).
 - 2026-12-08 Claude: Tickle and Crickllion READMEs + demo videos pushed to main.
 - 2026-12-08 Claude: Inflo README + video pushed to biz main. FPL Advisor README + sample-data video pushed to branch claude/portfolio-readme (needs merge, task 5.3).
+- 2026-12-08 Claude: App Factory README + diagram and Codex App Factory summary pushed to main. Jerry README + sample-data screenshots pushed to branch codex/portfolio-readme (needs merge, task 5.3). Next: Phase 4 profile README, then Phase 5 settings.

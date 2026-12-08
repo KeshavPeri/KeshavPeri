@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;height:900px;background:#0b0d12;font-family:Inter,sans-serif;color:#e8eaf0;-webkit-font-smoothing:antialiased;padding:56px 64px;position:relative;overflow:hidden}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 600px at 10% 0%,rgba(80,110,255,.16),transparent 60%),radial-gradient(800px 600px at 100% 100%,rgba(255,120,90,.12),transparent 60%)}
+h1{position:relative;font-size:40px;font-weight:700;letter-spacing:-.02em}
+.sub{position:relative;margin-top:8px;font-size:20px;color:rgba(232,234,240,.65)}
+.cols{position:relative;display:grid;grid-template-columns:1fr 1.55fr 1fr;gap:28px;margin-top:40px}
+.col{border-radius:22px;padding:24px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.when{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:rgba(232,234,240,.55);font-weight:600}
+.who{margin-top:4px;font-size:22px;font-weight:650}
+.box{margin-top:16px;border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.box b{display:block;font-size:19px;font-weight:650}
+.box span{display:block;margin-top:4px;font-size:15.5px;line-height:1.4;color:rgba(232,234,240,.7)}
+.me{background:rgba(120,200,255,.1);box-shadow:inset 0 0 0 1px rgba(120,200,255,.35)}
+.ai{background:rgba(160,140,255,.1);box-shadow:inset 0 0 0 1px rgba(160,140,255,.35)}
+.out{background:rgba(110,220,170,.1);box-shadow:inset 0 0 0 1px rgba(110,220,170,.35)}
+.stop{background:rgba(255,120,100,.1);box-shadow:inset 0 0 0 1px rgba(255,120,100,.4)}
+.row{display:flex;gap:14px;align-items:stretch}
+.row .box{flex:1}
+.arrow{text-align:center;font-size:22px;color:rgba(232,234,240,.45);margin-top:10px;line-height:1}
+.legend{position:relative;display:flex;gap:26px;margin-top:30px;font-size:16px;color:rgba(232,234,240,.7)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+</style></head><body>
+<h1>How my apps get built overnight</h1>
+<div class="sub">App Factory: a semi-autonomous pipeline on Claude Code (Codex version: Codex App Factory). I decide what to build; agents build it while I sleep.</div>
+<div class="cols">
+  <div class="col">
+    <div class="when">Evening · 15 min</div><div class="who">Me</div>
+    <div class="box me"><b>Write the product brief</b><span>Purpose, users, scope, data sources and pre-answered questions.</span></div>
+    <div class="arrow">↓</div>
+    <div class="box me"><b>Queue tickets</b><span>One feature each, with a definition of done.</span></div>
+    <div class="arrow">↓</div>
+    <div class="box ai"><b>Analyst lints them with me</b><span>Flags anything vague while I'm still awake to answer. Labels the ticket <code>ready</code>.</span></div>
+  </div>
+  <div class="col">
+    <div class="when">Overnight · scheduled cloud run</div><div class="who">AI agents</div>
+    <div class="box ai"><b>Orchestrator</b><span>Picks up to three ready tickets, recovers any run that died, moves labels and logs every decision as it is made.</span></div>
+    <div class="arrow">↓</div>
+    <div class="row">
+      <div class="box ai"><b>Builder</b><span>Writes the code on its own branch and runs the checks.</span></div>
+      <div class="box ai"><b>Analyst</b><span>Answers the builder's questions from the brief.</span></div>
+      <div class="box ai"><b>QA</b><span>Tests against the definition of done. Up to two rounds of fixes.</span></div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="row">
+      <div class="box out"><b>Draft pull request</b><span>Preview link, what changed in plain English, key decisions and what was tested.</span></div>
+      <div class="box stop"><b>Or: stop and ask</b><span>Money, personal data, new accounts or live data always wait for me.</span></div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="when">Morning · 10 min</div><div class="who">Me, on my phone</div>
+    <div class="box me"><b>Read one paragraph</b><span>The review packet at the top of each pull request.</span></div>
+    <div class="arrow">↓</div>
+    <div class="box me"><b>Try the preview</b><span>Use the feature, not read the diff.</span></div>
+    <div class="arrow">↓</div>
+    <div class="box out"><b>Merge by hand</b><span>Nothing ships without me. The app redeploys itself.</span></div>
+  </div>
+</div>
+<div class="legend"><span><i style="background:rgba(120,200,255,.6)"></i>Me</span><span><i style="background:rgba(160,140,255,.6)"></i>AI agents</span><span><i style="background:rgba(110,220,170,.6)"></i>Output</span><span><i style="background:rgba(255,120,100,.7)"></i>Safety stop</span></div>
+</body></html>
