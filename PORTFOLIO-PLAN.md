@@ -97,8 +97,8 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - [ ] 4.2 Optional: 60-90 s portfolio reel stitched from the four videos, linked from the profile
 
 ### Phase 5: GitHub settings (needs Keshav signed in to GitHub)
-- [ ] 5.1 About box for each featured repo: description, website, topics
-- [ ] 5.2 Pin the six featured repos on the profile
+- [x] 5.1 About box for each featured repo: description, website, topics
+- [x] 5.2 Pin the six featured repos on the profile
 - [ ] 5.3 Merge the two portfolio branches (fpl-advisor, the-jerry-predictions)
 - [ ] 5.4 Decide on `biz`: its own CLAUDE.md says the repo should be private, but it is public with the full business design. Keshav and Devasri decide whether to keep it public.
 
@@ -116,3 +116,4 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - 2026-12-08 Claude: Inflo README + video pushed to biz main. FPL Advisor README + sample-data video pushed to branch claude/portfolio-readme (needs merge, task 5.3).
 - 2026-12-08 Claude: App Factory README + diagram and Codex App Factory summary pushed to main. Jerry README + sample-data screenshots pushed to branch codex/portfolio-readme (needs merge, task 5.3). Next: Phase 4 profile README, then Phase 5 settings.
 - 2026-12-08 Claude: profile README pushed. Opened PRs to merge: fpl-advisor #288, the-jerry-predictions #18 (the FPL GIF on the profile shows once #288 is merged).
+- 2026-12-08 Claude: About boxes (description, website, topics) set on 8 repos; pinned fpl-advisor, biz, crickllion, tickle, the-jerry-predictions, app-factory.
