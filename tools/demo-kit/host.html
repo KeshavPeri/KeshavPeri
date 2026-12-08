@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:local("Inter")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#07070b;font-family:Inter,-apple-system,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 800px at 15% 10%,var(--a1,#3a2a6a) 0%,transparent 60%),radial-gradient(1100px 900px at 90% 100%,var(--a2,#6a2a4a) 0%,transparent 60%),#07070b;transition:opacity .8s}
+#grain{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(0,0,0,.35))}
+.layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transition:opacity .7s ease, transform .9s cubic-bezier(.2,.8,.2,1)}
+.hide{opacity:0;pointer-events:none}
+/* title + end cards */
+#card{flex-direction:column;gap:22px;text-align:center}
+#card .kicker{font-size:26px;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
+#card h1{font-size:132px;font-weight:700;letter-spacing:-.035em;line-height:1}
+#card p{font-size:40px;color:rgba(255,255,255,.78);font-weight:400;max-width:1300px;line-height:1.3}
+#card .url{margin-top:18px;font-size:30px;font-weight:600;padding:16px 30px;border-radius:999px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+#card.hide{transform:scale(.97)}
+/* desktop window */
+#stage{transition:opacity .7s ease, transform .9s cubic-bezier(.2,.8,.2,1)}
+#stage.hide{transform:translateY(30px) scale(.98)}
+.desk #win{position:absolute;left:50%;top:70px;transform:translateX(-50%);width:var(--ww);border-radius:18px;overflow:hidden;background:#111;box-shadow:0 50px 120px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.14)}
+.desk #bar{height:38px;background:rgba(40,40,46,.96);display:flex;align-items:center;gap:9px;padding:0 16px}
+.desk #bar i{width:13px;height:13px;border-radius:50%;background:#ff5f57}.desk #bar i:nth-child(2){background:#febc2e}.desk #bar i:nth-child(3){background:#28c840}
+.desk #bar span{margin-left:18px;font-size:15px;color:rgba(255,255,255,.55);background:rgba(255,255,255,.07);padding:5px 14px;border-radius:7px}
+#view{position:relative;overflow:hidden}
+#view iframe{border:0;transform-origin:0 0;display:block;background:#fff}
+.desk #cap{position:absolute;left:0;right:0;bottom:44px;text-align:center}
+#cap span{display:inline-block;font-size:38px;font-weight:600;letter-spacing:-.01em;padding:14px 32px;border-radius:999px;background:rgba(10,10,14,.55);backdrop-filter:blur(20px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:opacity .35s, transform .35s}
+#cap span.swap{opacity:0;transform:translateY(8px)}
+/* phone */
+.phone #win{position:absolute;left:300px;top:50%;transform:translateY(-50%);padding:16px;border-radius:66px;background:#0d0d10;box-shadow:0 60px 140px rgba(0,0,0,.65),0 0 0 2px rgba(255,255,255,.16),inset 0 0 0 2px rgba(255,255,255,.06)}
+.phone #bar{display:none}
+.phone #view{border-radius:50px}
+.phone #cap{position:absolute;left:900px;right:140px;top:50%;transform:translateY(-50%);text-align:left}
+.phone #cap span{font-size:64px;line-height:1.12;font-weight:700;letter-spacing:-.03em;padding:0;background:none;box-shadow:none;backdrop-filter:none;border-radius:0}
+.phone #sub{display:block;margin-top:26px;font-size:32px;line-height:1.35;color:rgba(255,255,255,.7);font-weight:400;transition:opacity .35s}
+.desk #sub{display:none}
+#brand{position:absolute;left:56px;top:44px;font-size:26px;font-weight:700;letter-spacing:-.01em;color:rgba(255,255,255,.85);transition:opacity .6s}
+.desk #brand{display:none}
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="grain"></div>
+<div id="card" class="layer"><div class="kicker" id="kicker"></div><h1 id="title"></h1><p id="subtitle"></p><div class="url" id="url" hidden></div></div>
+<div id="stage" class="layer hide desk">
+  <div id="brand"></div>
+  <div id="win"><div id="bar"><i></i><i></i><i></i><span id="addr"></span></div><div id="view"><iframe id="app"></iframe></div></div>
+  <div id="cap"><span id="capText"></span><span id="sub"></span></div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+window.demo = {
+  setup({ mode, src, w, h, scale, a1, a2, addr, brand }) {
+    document.documentElement.style.setProperty('--a1', a1); document.documentElement.style.setProperty('--a2', a2);
+    const st = $('stage'); st.classList.remove('desk', 'phone'); st.classList.add(mode);
+    const f = $('app'); f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = `scale(${scale})`;
+    $('view').style.width = (w * scale) + 'px'; $('view').style.height = (h * scale) + 'px';
+    document.documentElement.style.setProperty('--ww', (w * scale) + 'px');
+    $('addr').textContent = addr || ''; $('brand').textContent = brand || '';
+    return new Promise((r) => { f.onload = () => r(true); f.src = src; });
+  },
+  card({ kicker = '', title = '', subtitle = '', url = '' }) {
+    $('kicker').textContent = kicker; $('title').textContent = title; $('subtitle').textContent = subtitle;
+    $('url').hidden = !url; $('url').textContent = url;
+    $('card').classList.remove('hide'); $('stage').classList.add('hide');
+    clearTimeout(this._t); this._t = setTimeout(() => { $('stage').style.visibility = 'hidden'; }, 900 * (window.SLOW || 1));
+  },
+  stage() { clearTimeout(this._t); $('stage').style.visibility = 'visible'; $('card').classList.add('hide'); $('stage').classList.remove('hide'); },
+  caption(text, sub = '') {
+    const c = $('capText'), s = $('sub');
+    c.classList.add('swap'); s.style.opacity = 0;
+    setTimeout(() => { c.textContent = text; s.textContent = sub; c.classList.remove('swap'); s.style.opacity = 1; }, 300 * (window.SLOW || 1));
+  }
+};
+</script>
+</body>
+</html>

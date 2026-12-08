@@ -73,8 +73,8 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - [x] 0.3 Push this plan and `CODEX-HANDOFF.md` to the profile repo
 
 ### Phase 1: READMEs (text first, media slots marked)
-- [ ] 1.1 tickle README (none exists today)
-- [ ] 1.2 crickllion README rewrite (keep run instructions under "For developers")
+- [x] 1.1 tickle README (none exists today)
+- [x] 1.2 crickllion README rewrite (keep run instructions under "For developers")
 - [ ] 1.3 biz (Inflo) README (none exists today)
 - [ ] 1.4 fpl-advisor README rewrite (keep pipeline notes under "For developers"), on its branch
 - [ ] 1.5 the-jerry-predictions README rewrite, on its branch
@@ -86,8 +86,8 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - [ ] 2.2 FPL Advisor, Jerry Predictions: capture from the live sites
 
 ### Phase 3: videos (the four main ones)
-- [ ] 3.1 Crickllion video + GIF
-- [ ] 3.2 Tickle video + GIF
+- [x] 3.1 Crickllion video + GIF
+- [x] 3.2 Tickle video + GIF
 - [ ] 3.3 Inflo video + GIF
 - [ ] 3.4 FPL Advisor video + GIF
 - [ ] 3.5 App Factory pipeline diagram
@@ -102,7 +102,14 @@ A recruiter or hiring manager who opens github.com/KeshavPeri should understand 
 - [ ] 5.3 Merge the two portfolio branches (fpl-advisor, the-jerry-predictions)
 - [ ] 5.4 Decide on `biz`: its own CLAUDE.md says the repo should be private, but it is public with the full business design. Keshav and Devasri decide whether to keep it public.
 
+## Notes for whoever continues
+
+- Demo videos are made with a small Playwright + ffmpeg toolkit. Its source is in `tools/demo-kit/` in this repo: `host.html` is the title card / window / phone frame / captions page, `kit.py` records it with Chrome's screencast in slow motion and builds the MP4 and GIF, and `*_demo.py` are the per-app scripts. Run with `python3 -I tools/demo-kit/<app>_demo.py` after `pip install playwright && playwright install chromium`.
+- FPL Advisor's live home screen shows real mini-league rivals' names. Do not film the live site. Film it with sample data instead.
+- Tickle's daily schedule ran out on 30 Nov 2026 and its nightly jobs stopped on 26 Aug 2026; flagged to Keshav, not part of this plan.
+
 ## Log
 
 - 2026-12-08 Claude: surveyed repos, wrote plan.
 - 2026-12-08 Claude: profile repo created by Keshav; plan and Codex handoff pushed. Tickle demo video recorded (not yet committed).
+- 2026-12-08 Claude: Tickle and Crickllion READMEs + demo videos pushed to main.
