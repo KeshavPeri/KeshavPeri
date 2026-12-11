@@ -43,6 +43,8 @@ A daily Wordle-style game: guess the mystery stock from its chart and clues. Dat
 
 **Also:** [The Jerry Predictions](https://github.com/KeshavPeri/the-jerry-predictions), a season-long prediction game for four friends, built end to end by Codex agents · [Glass Pomodoro](https://github.com/KeshavPeri/glass-pomodoro), a calm focus timer that sits on top of Apple Music, as a web app and a free Mac app.
 
+**Skills:** [Copilot Studio Agent Architect](https://github.com/KeshavPeri/copilot-studio-agent-architect), a Claude skill that turns an idea for a Microsoft Copilot Studio agent into a build plan: design, tools, credit cost and a test set ready to import. It also reviews agents that already exist.
+
 ## How I build
 
 [![How my apps get built overnight](https://github.com/KeshavPeri/app-factory/raw/main/docs/media/app-factory-pipeline.png)](https://github.com/KeshavPeri/app-factory)
